@@ -5,3 +5,5 @@ release/*
 release.zip
 .idea/
 dev/*
+config.bat
+node_modules
