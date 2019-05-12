@@ -2,3 +2,5 @@
 node_modules/*
 release/*
 *.swp
+config.bat
+node_modules

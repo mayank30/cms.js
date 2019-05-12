@@ -5,11 +5,11 @@
   "keywords": "client-side, javascript, site-generator",
   "homepage": "https://github.com/chrisdiana/cms.js",
   "scripts": {
-    "build": "rollup -c",
+    "build": "node init && rollup -c",
     "watch": "rollup -c -w",
-    "dev": "npm-run-all --parallel serve watch",
+    "dev": "node init && npm-run-all --parallel serve watch",
     "serve": "serve ./",
-    "start": "npm run dev"
+    "start": "node init && npm run dev"
   },
   "repository": {
     "type": "git",
